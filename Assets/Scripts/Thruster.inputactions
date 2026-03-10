@@ -1,0 +1,66 @@
+{
+    "version": 1,
+    "name": "Thruster",
+    "maps": [
+        {
+            "name": "Rocket",
+            "id": "d612286f-97b8-4b92-b78a-03209653d80f",
+            "actions": [
+                {
+                    "name": "Thruster",
+                    "type": "Button",
+                    "id": "7cfedd8f-225c-4533-92af-5d15c02fcf57",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "SteerThrust",
+                    "type": "Value",
+                    "id": "260ba394-a278-4058-a6bc-117cd7fa7247",
+                    "expectedControlType": "Axis",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "5a0a8813-c463-41fb-acd6-53b2ecf0ab06",
+                    "path": "<Keyboard>/space",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Thruster",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "832df8ba-1c5e-4a2f-9808-e1af2f2ee78a",
+                    "path": "<Keyboard>/a",
+                    "interactions": "Hold",
+                    "processors": "",
+                    "groups": "",
+                    "action": "SteerThrust",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "a6aeafb2-ecc7-4370-b7ce-ef2fbb5181fe",
+                    "path": "<Keyboard>/d",
+                    "interactions": "Hold",
+                    "processors": "Invert",
+                    "groups": "",
+                    "action": "SteerThrust",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
